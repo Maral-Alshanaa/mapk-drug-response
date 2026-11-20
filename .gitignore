@@ -6,3 +6,7 @@ __pycache__/
 .env
 *.pem
 *.key
+*.ipynb
+*.pyc
+*.token
+.DS_Store
