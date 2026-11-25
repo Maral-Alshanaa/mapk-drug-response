@@ -1,6 +1,6 @@
 # Preregistration: does MPAS add out-of-sample value for trametinib sensitivity?
 
-Status: DRAFT, NOT FROZEN. The tag `prereg-v1` is created only after the explicit word "freeze".
+Status: FROZEN by the annotated tag `prereg-v1`, applied to the merge commit of the pull request that contains this text. Any change after the tag requires a deviation ADR.
 Date of draft: 2026-11-21. Decisions are recorded in ADR-003 to ADR-006; thresholds in docs/thresholds.md; sources in docs/prereg/literature.md.
 
 ## 1. Question and hypothesis
