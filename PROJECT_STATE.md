@@ -1,10 +1,10 @@
 # Project state
 
-- Phase: 1 (preregistration and power simulation): freeze in progress
-- Last updated: 2026-11-25 17:10 UTC
-- Branch: prereg-freeze (PR to main; the annotated tag prereg-v1 is applied to its merge commit)
-- Tags: phase0-complete; prereg-v1 pending
-- Documents: PREREG.md, thresholds.md, literature.md, ADR-003 to ADR-006 (merged); status line updated in this PR
+- Phase: 1 complete (preregistration frozen at tag prereg-v1); Phase 2 not started
+- Last updated: 2026-11-27 11:51 UTC
+- Branch: phase1-handoff (post-tag PR: ADR file renames, ADR-007, handoff)
+- Tags: phase0-complete; prereg-v1 (commit 4096380f3a01db7d5c52142de84dea4b02e8ecc5)
+- Handoff: docs/handoff/phase-1.md
 - Association analyses on real data: none (blinding until Phase 3)
-- Open before Phase 3: MSigDB/PROGENy versions and hashes, thiotepa check, panel x lineage count, Zotero checks, HTS002 field check
-- Next: tag prereg-v1, then docs/handoff/phase-1.md and the context pack
+- Open before Phase 3: see docs/handoff/phase-1.md
+- Next: Phase 2 (implementation and synthetic tests)
