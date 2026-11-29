@@ -1,0 +1,40 @@
+{
+  "tag": "prereg-v1",
+  "files": [
+    {
+      "path": "docs/prereg/PREREG.md",
+      "tag_path": "docs/prereg/PREREG.md",
+      "sha256": "748b4a168c25e4358f29786766e9f5a85ca82d466857f221d6985f8a154320a2"
+    },
+    {
+      "path": "docs/thresholds.md",
+      "tag_path": "docs/thresholds.md",
+      "sha256": "46a481a957567b2e54ae708e12c8bb82ae39317d23190fed4c771e696b1c93b7"
+    },
+    {
+      "path": "docs/prereg/literature.md",
+      "tag_path": "docs/prereg/literature.md",
+      "sha256": "0484ad51cdc5c05ca72b1fca3f36bf1bfaba5f76e85631042e1fa1073376f346"
+    },
+    {
+      "path": "docs/decisions/ADR-003-primary-response-and-row-rules.md",
+      "tag_path": "docs/decisions/ADR-003",
+      "sha256": "5509dc236e4b7ca97cc5cf769d05ef7610a3999b23fbc95a5078bc7edaa61d3c"
+    },
+    {
+      "path": "docs/decisions/ADR-004-cv-design-and-models.md",
+      "tag_path": "docs/decisions/ADR-004",
+      "sha256": "86e4a28a7ff559a9d889ecd95eb1fc4f97e91eecfcd42d6b3ccd5df4b2f6bd99"
+    },
+    {
+      "path": "docs/decisions/ADR-005-ci-procedure-power-and-go.md",
+      "tag_path": "docs/decisions/ADR-005",
+      "sha256": "2bd4359ae87dce36ada1ab84602af4e06ac5f187a16bbfd9ab99e5e1c23a5bec"
+    },
+    {
+      "path": "docs/decisions/ADR-006-controls-and-gates.md",
+      "tag_path": "docs/decisions/ADR-006",
+      "sha256": "56251c26b90ef72a275e3025e536410eecc00b304fa16a77e906a4cb472bc08a"
+    }
+  ]
+}
