@@ -1,10 +1,5 @@
 # Project state
 
-- Phase: 1 complete (preregistration frozen at tag prereg-v1); Phase 2 not started
-- Last updated: 2026-11-27 11:51 UTC
-- Branch: phase1-handoff (post-tag PR: ADR file renames, ADR-007, handoff)
-- Tags: phase0-complete; prereg-v1 (commit 4096380f3a01db7d5c52142de84dea4b02e8ecc5)
-- Handoff: docs/handoff/phase-1.md
-- Association analyses on real data: none (blinding until Phase 3)
-- Open before Phase 3: see docs/handoff/phase-1.md
-- Next: Phase 2 (implementation and synthetic tests)
+- Status: CLOSED (early termination at pre-registered gate G3, Phase 3). See docs/decisions/ADR-010-closure-at-gate-g3.md
+- No response value read in Phase 3; no MPAS-vs-trametinib association computed; no result about MPAS exists.
+- Tags: prereg-v1, code-v1 (unchanged)
